@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Find Jobs – NexaWork</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top nw-navbar">
+  <div class="container">
+    <a class="navbar-brand nw-brand" href="index.html"><span>Nexa</span>Work</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" href="jobs.html">Find Jobs</a></li>
+        <li class="nav-item"><a class="nav-link" href="companies.html">Companies</a></li>
+        <li class="nav-item"><a class="nav-link" href="resume.html">Resume Builder</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn nw-btn-outline" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="btn nw-btn-primary" href="register.html">Sign Up Free</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="nw-page-hero">
+  <div class="container position-relative z-2">
+    <ul class="nw-breadcrumb">
+      <li><a href="index.html">Home</a></li>
+      <li>Find Jobs</li>
+    </ul>
+    <h1>Find Your Next<br/>Opportunity</h1>
+    <p>1,247,890 jobs available right now. Start searching.</p>
+    <!-- Search bar -->
+    <div class="nw-search-box mt-4" style="max-width:760px">
+      <div class="row g-2 align-items-center">
+        <div class="col-md-5">
+          <div class="nw-input-wrap">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Job title, skills, keyword…" />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="nw-input-wrap">
+            <i class="fas fa-map-marker-alt"></i>
+            <input type="text" placeholder="City, state or remote" />
+          </div>
+        </div>
+        <div class="col-md-3">
+          <button class="btn nw-btn-primary w-100 py-3">Search</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<section class="py-5" style="background:#f8fafc">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- SIDEBAR FILTERS -->
+      <div class="col-lg-3">
+        <div class="nw-filter-box mb-4">
+          <h6>Job Type</h6>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="ft" checked/><label class="form-check-label" for="ft">Full-time <span class="text-muted small">(842)</span></label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="pt"/><label class="form-check-label" for="pt">Part-time <span class="text-muted small">(234)</span></label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="rm" checked/><label class="form-check-label" for="rm">Remote <span class="text-muted small">(610)</span></label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="ct"/><label class="form-check-label" for="ct">Contract <span class="text-muted small">(189)</span></label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="in"/><label class="form-check-label" for="in">Internship <span class="text-muted small">(78)</span></label></div>
+        </div>
+
+        <div class="nw-filter-box mb-4">
+          <h6>Experience Level</h6>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="e1"/><label class="form-check-label" for="e1">Entry Level</label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="e2" checked/><label class="form-check-label" for="e2">Mid Level</label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="e3" checked/><label class="form-check-label" for="e3">Senior Level</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="e4"/><label class="form-check-label" for="e4">Director / VP</label></div>
+        </div>
+
+        <div class="nw-filter-box mb-4">
+          <h6>Salary Range</h6>
+          <input type="range" class="form-range" min="30000" max="300000" value="150000" style="accent-color:var(--accent)"/>
+          <div class="d-flex justify-content-between text-muted small">
+            <span>$30k</span><span>$150k+</span>
+          </div>
+        </div>
+
+        <div class="nw-filter-box">
+          <h6>Category</h6>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="c1" checked/><label class="form-check-label" for="c1">Technology</label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="c2"/><label class="form-check-label" for="c2">Design</label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="c3"/><label class="form-check-label" for="c3">Marketing</label></div>
+          <div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="c4"/><label class="form-check-label" for="c4">Finance</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="c5"/><label class="form-check-label" for="c5">Healthcare</label></div>
+        </div>
+      </div>
+
+      <!-- JOB LISTINGS -->
+      <div class="col-lg-9">
+        <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+          <p class="mb-0 text-muted small"><strong style="color:var(--primary)">2,341 jobs</strong> found for your search</p>
+          <select class="form-select form-select-sm" style="width:auto;font-size:0.85rem;">
+            <option>Most Relevant</option>
+            <option>Newest First</option>
+            <option>Highest Salary</option>
+          </select>
+        </div>
+
+        <div class="d-flex flex-column gap-3">
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#e8f4ff;color:#3b82f6">G</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">Senior Frontend Engineer</div>
+              <div class="nw-jl-company">Google • Mountain View, CA</div>
+              <div class="nw-jl-tags"><span>React</span><span>TypeScript</span><span>GraphQL</span><span>Remote OK</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$140k–$180k</div>
+              <span class="nw-jl-time">2h ago</span>
+              <span class="nw-job-type remote mt-2">Remote</span>
+            </div>
+          </a>
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#fff3e0;color:#f59e0b">A</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">Product Designer</div>
+              <div class="nw-jl-company">Airbnb • Remote</div>
+              <div class="nw-jl-tags"><span>Figma</span><span>UX Research</span><span>Prototyping</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$120k–$160k</div>
+              <span class="nw-jl-time">5h ago</span>
+              <span class="nw-job-type full mt-2">Full-time</span>
+            </div>
+          </a>
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#f0fdf4;color:#22c55e">M</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">Data Scientist – ML Platform</div>
+              <div class="nw-jl-company">Meta • Menlo Park, CA</div>
+              <div class="nw-jl-tags"><span>Python</span><span>TensorFlow</span><span>SQL</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$160k–$210k</div>
+              <span class="nw-jl-time">1d ago</span>
+              <span class="nw-job-type full mt-2">Full-time</span>
+            </div>
+          </a>
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#fdf4ff;color:#a855f7">S</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">Backend Engineer – Payments</div>
+              <div class="nw-jl-company">Stripe • Remote</div>
+              <div class="nw-jl-tags"><span>Go</span><span>Kubernetes</span><span>PostgreSQL</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$150k–$195k</div>
+              <span class="nw-jl-time">2d ago</span>
+              <span class="nw-job-type remote mt-2">Remote</span>
+            </div>
+          </a>
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#fff0f0;color:#ef4444">N</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">iOS Developer</div>
+              <div class="nw-jl-company">Netflix • Los Gatos, CA</div>
+              <div class="nw-jl-tags"><span>Swift</span><span>SwiftUI</span><span>Xcode</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$145k–$185k</div>
+              <span class="nw-jl-time">3d ago</span>
+              <span class="nw-job-type full mt-2">Full-time</span>
+            </div>
+          </a>
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#f0f9ff;color:#0ea5e9">Sp</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">Growth Marketing Manager</div>
+              <div class="nw-jl-company">Spotify • New York, NY</div>
+              <div class="nw-jl-tags"><span>SEO</span><span>Paid Social</span><span>Analytics</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$95k–$125k</div>
+              <span class="nw-jl-time">3d ago</span>
+              <span class="nw-job-type full mt-2">Full-time</span>
+            </div>
+          </a>
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#fffbeb;color:#d97706">T</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">DevOps Engineer</div>
+              <div class="nw-jl-company">Tesla • Palo Alto, CA</div>
+              <div class="nw-jl-tags"><span>AWS</span><span>Terraform</span><span>Docker</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$130k–$170k</div>
+              <span class="nw-jl-time">4d ago</span>
+              <span class="nw-job-type full mt-2">Full-time</span>
+            </div>
+          </a>
+
+          <a href="job-detail.html" class="nw-jl-card">
+            <div class="nw-jl-logo" style="background:#f5f3ff;color:#7c3aed">Sh</div>
+            <div class="flex-grow-1">
+              <div class="nw-jl-title">Frontend Developer (React)</div>
+              <div class="nw-jl-company">Shopify • Remote</div>
+              <div class="nw-jl-tags"><span>React</span><span>Next.js</span><span>CSS-in-JS</span></div>
+            </div>
+            <div class="nw-jl-meta">
+              <div class="nw-jl-salary">$110k–$145k</div>
+              <span class="nw-jl-time">5d ago</span>
+              <span class="nw-job-type remote mt-2">Remote</span>
+            </div>
+          </a>
+
+        </div>
+
+        <!-- PAGINATION -->
+        <nav class="mt-5">
+          <ul class="pagination justify-content-center gap-1">
+            <li class="page-item disabled"><a class="page-link" href="#">‹</a></li>
+            <li class="page-item active"><a class="page-link" href="#" style="background:var(--accent);border-color:var(--accent)">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">…</a></li>
+            <li class="page-item"><a class="page-link" href="#">24</a></li>
+            <li class="page-item"><a class="page-link" href="#">›</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="nw-footer py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="nw-brand d-inline-block mb-3" href="index.html"><span>Nexa</span>Work</a>
+        <p class="text-muted small">Connecting talent with opportunity across the globe.</p>
+        <div class="nw-social mt-3">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>For Job Seekers</h6>
+        <ul class="list-unstyled nw-footer-links">
+          <li><a href="jobs.html">Browse Jobs</a></li>
+          <li><a href="resume.html">Resume Builder</a></li>
+          <li><a href="companies.html">Companies</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Company</h6>
+        <ul class="list-unstyled nw-footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr style="border-color:rgba(255,255,255,0.1)" class="mt-4 mb-3"/>
+    <p class="text-center text-muted small mb-0">© 2025 NexaWork. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

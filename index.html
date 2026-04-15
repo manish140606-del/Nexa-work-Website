@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NexaWork – Find Your Dream Job</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top nw-navbar">
+  <div class="container">
+    <a class="navbar-brand nw-brand" href="index.html"><span>Nexa</span>Work</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="jobs.html">Find Jobs</a></li>
+        <li class="nav-item"><a class="nav-link" href="companies.html">Companies</a></li>
+        <li class="nav-item"><a class="nav-link" href="resume.html">Resume Builder</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn nw-btn-outline" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="btn nw-btn-primary" href="register.html">Sign Up Free</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="nw-hero">
+  <div class="nw-hero-bg"></div>
+  <div class="container position-relative z-2">
+    <div class="row align-items-center min-vh-100 pt-5">
+      <div class="col-lg-7">
+        <div class="nw-badge mb-4"><i class="fas fa-bolt me-2"></i>2,847 new jobs this week</div>
+        <h1 class="nw-hero-title">Find Work That <span class="nw-accent">Moves</span> You Forward</h1>
+        <p class="nw-hero-sub">Connect with top companies. Discover roles that match your ambition. Your next career chapter starts here.</p>
+
+        <div class="nw-search-box mt-5">
+          <div class="row g-2 align-items-center">
+            <div class="col-md-5">
+              <div class="nw-input-wrap">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Job title, skills, keyword…" />
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="nw-input-wrap">
+                <i class="fas fa-map-marker-alt"></i>
+                <input type="text" placeholder="City, state or remote" />
+              </div>
+            </div>
+            <div class="col-md-3">
+              <a href="jobs.html" class="btn nw-btn-primary w-100 py-3">Search Jobs</a>
+            </div>
+          </div>
+          <div class="nw-popular mt-3">
+            <span>Popular:</span>
+            <a href="jobs.html">UI Designer</a>
+            <a href="jobs.html">React Developer</a>
+            <a href="jobs.html">Data Analyst</a>
+            <a href="jobs.html">Product Manager</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block">
+        <div class="nw-hero-visual">
+          <div class="nw-float-card card1">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt=""/>
+            <div>
+              <strong>Sarah K.</strong><br/><small>Got hired at Google 🎉</small>
+            </div>
+          </div>
+          <div class="nw-float-card card2">
+            <i class="fas fa-briefcase"></i>
+            <div><strong>1.2M+</strong><br/><small>Active Jobs</small></div>
+          </div>
+          <div class="nw-center-circle">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <div class="nw-float-card card3">
+            <i class="fas fa-building"></i>
+            <div><strong>50K+</strong><br/><small>Companies Hiring</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="nw-stats py-5">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3">
+        <div class="nw-stat-box">
+          <h2>1.2M<span>+</span></h2>
+          <p>Active Jobs</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="nw-stat-box">
+          <h2>50K<span>+</span></h2>
+          <p>Companies</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="nw-stat-box">
+          <h2>8M<span>+</span></h2>
+          <p>Job Seekers</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="nw-stat-box">
+          <h2>94<span>%</span></h2>
+          <p>Success Rate</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="nw-section py-6">
+  <div class="container">
+    <div class="nw-section-head text-center mb-5">
+      <span class="nw-tag">Explore by Category</span>
+      <h2 class="nw-section-title">Browse Thousands of Roles</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#e8f4ff;color:#3b82f6"><i class="fas fa-laptop-code"></i></div>
+          <h5>Technology</h5>
+          <span>24,312 jobs</span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#fff3e0;color:#f59e0b"><i class="fas fa-palette"></i></div>
+          <h5>Design</h5>
+          <span>8,900 jobs</span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#f0fdf4;color:#22c55e"><i class="fas fa-chart-line"></i></div>
+          <h5>Marketing</h5>
+          <span>12,450 jobs</span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#fdf4ff;color:#a855f7"><i class="fas fa-dollar-sign"></i></div>
+          <h5>Finance</h5>
+          <span>9,870 jobs</span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#fff0f0;color:#ef4444"><i class="fas fa-heartbeat"></i></div>
+          <h5>Healthcare</h5>
+          <span>18,230 jobs</span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#f0f9ff;color:#0ea5e9"><i class="fas fa-graduation-cap"></i></div>
+          <h5>Education</h5>
+          <span>7,640 jobs</span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#fffbeb;color:#d97706"><i class="fas fa-hard-hat"></i></div>
+          <h5>Engineering</h5>
+          <span>15,900 jobs</span>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="jobs.html" class="nw-cat-card">
+          <div class="nw-cat-icon" style="background:#f5f3ff;color:#7c3aed"><i class="fas fa-boxes"></i></div>
+          <h5>Logistics</h5>
+          <span>6,310 jobs</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED JOBS -->
+<section class="nw-section nw-dark-section py-6">
+  <div class="container">
+    <div class="nw-section-head mb-5 d-flex justify-content-between align-items-end flex-wrap gap-3">
+      <div>
+        <span class="nw-tag nw-tag-light">Hot Opportunities</span>
+        <h2 class="nw-section-title text-white">Featured Jobs</h2>
+      </div>
+      <a href="jobs.html" class="btn nw-btn-outline-light">View All Jobs <i class="fas fa-arrow-right ms-2"></i></a>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="nw-job-card">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <div class="nw-company-logo" style="background:#e8f4ff">G</div>
+            <span class="nw-job-type full">Full-time</span>
+          </div>
+          <h5>Senior Frontend Engineer</h5>
+          <p class="nw-job-company">Google • Mountain View, CA</p>
+          <div class="nw-job-tags">
+            <span>React</span><span>TypeScript</span><span>Remote OK</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mt-3">
+            <strong class="nw-salary">$140k – $180k</strong>
+            <a href="job-detail.html" class="btn nw-btn-sm">Apply Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="nw-job-card nw-job-featured">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <div class="nw-company-logo" style="background:#fff3e0">A</div>
+            <span class="nw-job-type remote">Remote</span>
+          </div>
+          <h5>Product Designer</h5>
+          <p class="nw-job-company">Airbnb • Remote</p>
+          <div class="nw-job-tags">
+            <span>Figma</span><span>UX Research</span><span>Prototyping</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mt-3">
+            <strong class="nw-salary">$120k – $160k</strong>
+            <a href="job-detail.html" class="btn nw-btn-sm">Apply Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="nw-job-card">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <div class="nw-company-logo" style="background:#f0fdf4">M</div>
+            <span class="nw-job-type part">Part-time</span>
+          </div>
+          <h5>Data Scientist</h5>
+          <p class="nw-job-company">Meta • Menlo Park, CA</p>
+          <div class="nw-job-tags">
+            <span>Python</span><span>ML</span><span>SQL</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mt-3">
+            <strong class="nw-salary">$130k – $170k</strong>
+            <a href="job-detail.html" class="btn nw-btn-sm">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="nw-section py-6">
+  <div class="container">
+    <div class="nw-section-head text-center mb-5">
+      <span class="nw-tag">Simple Process</span>
+      <h2 class="nw-section-title">Get Hired in 3 Steps</h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="nw-step text-center">
+          <div class="nw-step-num">01</div>
+          <div class="nw-step-icon"><i class="fas fa-user-plus"></i></div>
+          <h4>Create Profile</h4>
+          <p>Build your professional profile in minutes. Add your skills, experience, and portfolio.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="nw-step text-center">
+          <div class="nw-step-num">02</div>
+          <div class="nw-step-icon"><i class="fas fa-search"></i></div>
+          <h4>Discover Jobs</h4>
+          <p>Browse thousands of curated job listings matched to your skills and preferences.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="nw-step text-center">
+          <div class="nw-step-num">03</div>
+          <div class="nw-step-icon"><i class="fas fa-paper-plane"></i></div>
+          <h4>Apply & Get Hired</h4>
+          <p>Send your application with one click. Track your status and land your dream job.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOP COMPANIES -->
+<section class="nw-section py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p class="text-muted mb-2">Trusted by 50,000+ leading companies</p>
+      <div class="nw-logos d-flex flex-wrap justify-content-center align-items-center gap-4">
+        <span class="nw-logo-brand">Google</span>
+        <span class="nw-logo-brand">Microsoft</span>
+        <span class="nw-logo-brand">Amazon</span>
+        <span class="nw-logo-brand">Apple</span>
+        <span class="nw-logo-brand">Netflix</span>
+        <span class="nw-logo-brand">Spotify</span>
+        <span class="nw-logo-brand">Stripe</span>
+        <span class="nw-logo-brand">Shopify</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="nw-section py-6">
+  <div class="container">
+    <div class="nw-section-head text-center mb-5">
+      <span class="nw-tag">Success Stories</span>
+      <h2 class="nw-section-title">People Who Found Their Dream Job</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="nw-testimonial">
+          <div class="nw-stars">★★★★★</div>
+          <p>"NexaWork helped me land a senior dev role at my dream company within 3 weeks. The AI matching is incredible!"</p>
+          <div class="nw-t-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt=""/>
+            <div><strong>James R.</strong><br/><small>Software Engineer @ Stripe</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="nw-testimonial nw-t-featured">
+          <div class="nw-stars">★★★★★</div>
+          <p>"The resume builder is a game-changer. Got 10x more callbacks after updating my profile here."</p>
+          <div class="nw-t-author">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt=""/>
+            <div><strong>Sarah M.</strong><br/><small>Product Designer @ Airbnb</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="nw-testimonial">
+          <div class="nw-stars">★★★★★</div>
+          <p>"From job search to offer letter in 2 weeks. The company insights helped me prepare for interviews perfectly."</p>
+          <div class="nw-t-author">
+            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt=""/>
+            <div><strong>David K.</strong><br/><small>Data Analyst @ Google</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="nw-cta py-6">
+  <div class="container text-center">
+    <h2>Ready to Start Your Journey?</h2>
+    <p>Join 8 million professionals who found their dream job on NexaWork.</p>
+    <div class="d-flex gap-3 justify-content-center flex-wrap mt-4">
+      <a href="register.html" class="btn nw-btn-primary btn-lg">Create Free Account</a>
+      <a href="jobs.html" class="btn nw-btn-outline btn-lg">Browse Jobs</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="nw-footer py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="nw-brand d-inline-block mb-3" href="index.html"><span>Nexa</span>Work</a>
+        <p class="text-muted small">Connecting talent with opportunity across the globe. Your career, your future, your terms.</p>
+        <div class="nw-social mt-3">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>For Job Seekers</h6>
+        <ul class="list-unstyled nw-footer-links">
+          <li><a href="jobs.html">Browse Jobs</a></li>
+          <li><a href="resume.html">Resume Builder</a></li>
+          <li><a href="companies.html">Companies</a></li>
+          <li><a href="blog.html">Career Advice</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>For Employers</h6>
+        <ul class="list-unstyled nw-footer-links">
+          <li><a href="#">Post a Job</a></li>
+          <li><a href="#">Search Resumes</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Enterprise</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Company</h6>
+        <ul class="list-unstyled nw-footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Support</h6>
+        <ul class="list-unstyled nw-footer-links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="mt-5 mb-3" style="border-color:rgba(255,255,255,0.1)"/>
+    <p class="text-center text-muted small mb-0">© 2025 NexaWork. All rights reserved. Designed with ❤️</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
